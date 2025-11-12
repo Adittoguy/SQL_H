@@ -1,0 +1,1 @@
+select avg(population) as avrage from city where district = 'california';

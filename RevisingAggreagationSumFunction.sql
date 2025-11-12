@@ -1,0 +1,1 @@
+SELECT sum(population) as total from city where district = 'california';
